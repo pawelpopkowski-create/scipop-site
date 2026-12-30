@@ -1,0 +1,9 @@
+<!DOCTYPE html>
+<html lang="pl"><head><meta charset="utf-8"><meta name="robots" content="noindex"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SCIPOP — autoryzacja</title>
+<style>body{background:#07080b;color:#c9d1dc;font-family:"Segoe UI",Arial,sans-serif;padding:10vh 7vw}h1{color:#fff;font-weight:600;letter-spacing:.3em}code{display:block;background:#151820;padding:1rem;margin:1rem 0;word-break:break-all;color:#fff}</style>
+</head><body><h1>SCIPOP</h1>
+<p>Autoryzacja zakończona. Skopiuj cały adres z paska przeglądarki i wklej go w terminalu. / Authorization done. Copy the full address from the browser bar and paste it into the terminal.</p>
+<code id="c"></code>
+<script>var q=new URLSearchParams(location.search);document.getElementById('c').textContent=q.get('code')?'code: '+q.get('code'):(q.get('error')||'brak kodu / no code');</script>
+</body></html>
